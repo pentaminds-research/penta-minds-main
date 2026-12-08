@@ -1449,6 +1449,7 @@
   font-weight: 800;
   line-height: 1.2;
   margin-top: 20px;
+  text-align: centre;
 }
 
 @media (max-width: 920px) {
@@ -2008,6 +2009,7 @@
   display: inline-flex;
   font-weight: 800;
   letter-spacing: 0.02em;
+  text-align: centre;
 }
 
 .india-tiranga .tiranga-saffron {
