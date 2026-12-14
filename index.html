@@ -752,7 +752,7 @@ el.innerHTML = `
     // Show the unified core team only.
     // Associates are intentionally excluded.
    members
-          .filter((m) => m.team_type == "home")
+          .filter((m) => m.team_type == "home" || m.team_type == "team")
           .forEach((m) => grid.appendChild(buildTeamCard(m)));
 
     if (typeof revealObserver !== "undefined") {
